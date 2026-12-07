@@ -1,0 +1,1939 @@
+
+{% extends 'base/base.html' %}
+
+{% block content %}
+
+<div class="finagent">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">F</div>
+            <div>
+                <h2>FinAgent 360</h2>
+                <small>Financial Intelligence</small>
+            </div>
+        </div>
+
+        <div class="menu-label">PLATAFORMA</div>
+
+        <a class="menu-item active" href="#">
+            <span>◫</span> Executive Overview
+        </a>
+
+        <a class="menu-item" href="#">
+            <span>◈</span> Credit Risk
+        </a>
+
+        <a class="menu-item" href="#">
+            <span>⌁</span> Fraud Detection
+        </a>
+
+        <a class="menu-item" href="#">
+            <span>◎</span> AI Agents
+        </a>
+
+        <a class="menu-item" href="#">
+            <span>▤</span> Compliance
+        </a>
+
+        <a class="menu-item" href="#">
+            <span>◷</span> Transactions
+        </a>
+
+        <div class="menu-label second-label">SISTEMA</div>
+
+        <a class="menu-item" href="#">
+            <span>⚙</span> Configuración
+        </a>
+
+        <div class="menu-label">INFORMACIÓN</div>
+
+        <a class="menu-item" href="#info">
+            <span>ⓘ</span> INFO
+        </a>
+
+        <div class="sidebar-bottom">
+            <div class="online-dot"></div>
+            Sistema operativo
+            <small>All systems operational</small>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <span class="breadcrumb">
+                    FINANCIAL INTELLIGENCE PLATFORM / DEMO
+                </span>
+            </div>
+
+            <div class="top-actions">
+                <span class="demo-badge">AI CREDIT AGENT</span>
+                <span class="notification">♧</span>
+                <div class="avatar">FA</div>
+            </div>
+
+        </header>
+
+
+        <!-- TITLE -->
+        <section class="page-heading">
+
+            <div>
+                <h1>Executive Overview</h1>
+                <p>Panel de inteligencia financiera</p>
+            </div>
+
+            <div class="date-label">
+                <span>▦</span> 06 DIC 2026
+            </div>
+
+        </section>
+
+
+        <!-- KPI -->
+        <section class="kpi-grid">
+
+            <div class="kpi-card">
+
+                <div class="kpi-top">
+                    <span>Cartera de créditos</span>
+                    <span class="kpi-icon blue">◈</span>
+                </div>
+
+                <h2>S/ 12.5M</h2>
+
+                <div class="kpi-footer">
+                    <span class="positive">↑ 8.2%</span>
+                    <span>vs. período anterior</span>
+                </div>
+
+            </div>
+
+
+            <div class="kpi-card">
+
+                <div class="kpi-top">
+                    <span>Riesgo crediticio alto</span>
+                    <span class="kpi-icon orange">⚠</span>
+                </div>
+
+                <h2>8.4%</h2>
+
+                <div class="kpi-footer">
+                    <span class="negative">↑ 1.2%</span>
+                    <span>índice de riesgo</span>
+                </div>
+
+            </div>
+
+
+            <div class="kpi-card">
+
+                <div class="kpi-top">
+                    <span>Precisión detector fraude</span>
+                    <span class="kpi-icon green">✓</span>
+                </div>
+
+                <h2>96.8%</h2>
+
+                <div class="kpi-footer">
+                    <span class="positive">↑ 2.4%</span>
+                    <span>precisión del modelo</span>
+                </div>
+
+            </div>
+
+
+            <div class="kpi-card">
+
+                <div class="kpi-top">
+                    <span>Agentes activos</span>
+                    <span class="kpi-icon purple">✧</span>
+                </div>
+
+                <h2>12</h2>
+
+                <div class="kpi-footer">
+                    <span class="positive">● Operativos</span>
+                    <span>de 12 agentes</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHARTS -->
+        <section class="charts-grid">
+
+            <div class="panel">
+
+                <div class="panel-header">
+                    <div>
+                        <h3>Análisis de riesgo crediticio</h3>
+                        <p>Distribución simulada de clientes por nivel de riesgo</p>
+                    </div>
+
+                    <span class="tag">DEMO</span>
+                </div>
+
+                <div class="risk-chart-container">
+
+                    <div class="doughnut-container">
+                        <canvas id="riskChart"></canvas>
+
+                        <div class="chart-center">
+                            <strong>100%</strong>
+                            <small>Clientes</small>
+                        </div>
+                    </div>
+
+                    <div class="chart-legend">
+
+                        <div>
+                            <span class="legend-color low"></span>
+                            <span>Bajo riesgo</span>
+                            <strong>55%</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-color medium"></span>
+                            <span>Riesgo medio</span>
+                            <strong>36.6%</strong>
+                        </div>
+
+                        <div>
+                            <span class="legend-color high"></span>
+                            <span>Alto riesgo</span>
+                            <strong>8.4%</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h3>Evolución del riesgo</h3>
+                        <p>Índice de riesgo mensual (datos ilustrativos)</p>
+                    </div>
+
+                    <span class="tag">2026</span>
+
+                </div>
+
+                <div class="line-chart-container">
+                    <canvas id="evolutionChart"></canvas>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI AGENTS -->
+        <section class="panel agents-panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h3>Centro de agentes inteligentes</h3>
+                    <p>Monitoreo de agentes autónomos de inteligencia financiera</p>
+                </div>
+
+                <span class="active-agents">
+                    ● 12 agentes activos
+                </span>
+
+            </div>
+
+
+            <div class="agents-grid">
+
+
+                <div class="agent-card">
+
+                    <div class="agent-icon blue">
+                        ◈
+                    </div>
+
+                    <div class="agent-status">
+                        <span></span> Activo
+                    </div>
+
+                    <h4>Credit Risk Agent</h4>
+
+                    <p>
+                        Evalúa solicitudes, estima probabilidad de
+                        incumplimiento y explica los factores de riesgo.
+                    </p>
+
+                    <div class="agent-footer">
+                        <span>Credit Intelligence</span>
+                        <span>↗</span>
+                    </div>
+
+                </div>
+
+
+                <div class="agent-card">
+
+                    <div class="agent-icon orange">
+                        ⚡
+                    </div>
+
+                    <div class="agent-status">
+                        <span></span> Activo
+                    </div>
+
+                    <h4>Fraud Detection Agent</h4>
+
+                    <p>
+                        Identifica operaciones inusuales y genera
+                        alertas para revisión.
+                    </p>
+
+                    <div class="agent-footer">
+                        <span>Fraud Intelligence</span>
+                        <span>↗</span>
+                    </div>
+
+                </div>
+
+
+                <div class="agent-card">
+
+                    <div class="agent-icon green">
+                        ✓
+                    </div>
+
+                    <div class="agent-status">
+                        <span></span> Activo
+                    </div>
+
+                    <h4>Compliance Agent</h4>
+
+                    <p>
+                        Verifica políticas internas y requisitos
+                        regulatorios.
+                    </p>
+
+                    <div class="agent-footer">
+                        <span>Regulatory AI</span>
+                        <span>↗</span>
+                    </div>
+
+                </div>
+
+
+                <div class="agent-card">
+
+                    <div class="agent-icon purple">
+                        ✧
+                    </div>
+
+                    <div class="agent-status">
+                        <span></span> Activo
+                    </div>
+
+                    <h4>Investment Agent</h4>
+
+                    <p>
+                        Analiza tendencias y escenarios de inversión
+                        para generar recomendaciones.
+                    </p>
+
+                    <div class="agent-footer">
+                        <span>Investment Intelligence</span>
+                        <span>↗</span>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ALERTS -->
+        <section class="panel alerts-panel">
+
+            <div class="panel-header">
+
+                <div>
+                    <h3>Alertas inteligentes</h3>
+                    <p>Eventos identificados por los agentes autónomos</p>
+                </div>
+
+                <span class="alert-count">2 alertas pendientes</span>
+
+            </div>
+
+
+            <div class="alert-item">
+
+                <div class="alert-icon danger">
+                    !
+                </div>
+
+                <div class="alert-description">
+
+                    <h4>Transacción sospechosa detectada</h4>
+
+                    <p>
+                        Agente antifraude · Requiere investigación humana
+                    </p>
+
+                </div>
+
+                <div class="alert-priority high">
+                    Alta
+                </div>
+
+                <button class="review-btn">
+                    Revisar
+                </button>
+
+            </div>
+
+
+            <div class="alert-item">
+
+                <div class="alert-icon warning">
+                    !
+                </div>
+
+                <div class="alert-description">
+
+                    <h4>Solicitud con riesgo elevado</h4>
+
+                    <p>
+                        Agente de crédito · Requiere evaluación
+                    </p>
+
+                </div>
+
+                <div class="alert-priority medium">
+                    Media
+                </div>
+
+                <button class="review-btn">
+                    Revisar
+                </button>
+
+            </div>
+
+        </section>
+
+
+<!-- ===================================== -->
+<!-- INFO SECTION -->
+<!-- ===================================== -->
+
+<section class="info-section" id="info">
+
+    <div class="info-heading">
+        <div>
+            <span class="info-label">PLATFORM DOCUMENTATION</span>
+            <h2>INFO · FinAgent 360</h2>
+            <p>
+                Arquitectura, funcionalidades y capacidades de la
+                plataforma de inteligencia financiera autónoma.
+            </p>
+        </div>
+        <span class="info-version">VERSION 1.0 · DEMO</span>
+    </div>
+
+    <!-- FUNCIONALIDADES -->
+    <div class="panel info-panel">
+
+        <div class="panel-header">
+            <div>
+                <h3>4. Funcionalidades de cada módulo</h3>
+                <p>Capacidades principales y tecnologías utilizadas</p>
+            </div>
+            <span class="tag">AI MODULES</span>
+        </div>
+
+        <div class="info-table-container">
+            <table class="info-table">
+                <thead>
+                    <tr>
+                        <th>Módulo</th>
+                        <th>Funcionalidad</th>
+                        <th>Tecnología</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Credit Risk</strong></td>
+                        <td>Scoring y probabilidad de default</td>
+                        <td><span class="tech-tag">XGBoost</span> <span class="tech-tag">LightGBM</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Fraud Detection</strong></td>
+                        <td>Detección de anomalías</td>
+                        <td><span class="tech-tag">Isolation Forest</span> <span class="tech-tag">ML</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>AI Agents</strong></td>
+                        <td>Razonamiento y ejecución de tareas</td>
+                        <td><span class="tech-tag">LLM</span> <span class="tech-tag">LangGraph</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Robo-Advisory</strong></td>
+                        <td>Recomendaciones de inversión</td>
+                        <td><span class="tech-tag">Reinforcement Learning</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>RegTech</strong></td>
+                        <td>Cumplimiento normativo</td>
+                        <td><span class="tech-tag">RAG</span> <span class="tech-tag">LLM</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Explainability</strong></td>
+                        <td>Explicación de decisiones</td>
+                        <td><span class="tech-tag">SHAP</span> <span class="tech-tag">LIME</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+
+    <!-- ARQUITECTURA -->
+    <div class="panel info-panel">
+
+        <div class="panel-header">
+            <div>
+                <h3>5. Arquitectura tecnológica propuesta</h3>
+                <p>Arquitectura empresarial basada en microservicios e inteligencia artificial</p>
+            </div>
+            <span class="tag">SYSTEM ARCHITECTURE</span>
+        </div>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-layer frontend-layer">
+                <div class="architecture-icon">▣</div>
+                <div>
+                    <strong>Frontend – Financial Dashboard</strong>
+                    <p>React / Angular · TypeScript · Chart.js</p>
+                </div>
+            </div>
+
+            <div class="architecture-connector">↓</div>
+
+            <div class="architecture-layer gateway-layer">
+                <div class="architecture-icon">⇄</div>
+                <div>
+                    <strong>API Gateway</strong>
+                    <p>Spring Boot · REST API · OAuth2 · JWT</p>
+                </div>
+            </div>
+
+            <div class="architecture-connector">↓</div>
+
+            <div class="architecture-layer orchestration-layer">
+                <div class="architecture-icon">✧</div>
+                <div>
+                    <strong>Multi-Agent Orchestration</strong>
+                    <p>LangGraph · Supervisor Agent</p>
+
+                    <div class="architecture-agents">
+                        <span>Credit Agent</span>
+                        <span>Fraud Agent</span>
+                        <span>Compliance Agent</span>
+                        <span>Investment Agent</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="architecture-connector">↓</div>
+
+            <div class="architecture-grid">
+
+                <div class="architecture-layer">
+                    <div class="architecture-icon">◈</div>
+                    <div>
+                        <strong>ML Services</strong>
+                        <p>Python · Scikit-learn · XGBoost</p>
+                    </div>
+                </div>
+
+                <div class="architecture-layer">
+                    <div class="architecture-icon">✧</div>
+                    <div>
+                        <strong>LLM Services</strong>
+                        <p>Azure OpenAI · RAG</p>
+                    </div>
+                </div>
+
+                <div class="architecture-layer">
+                    <div class="architecture-icon">▤</div>
+                    <div>
+                        <strong>Database</strong>
+                        <p>PostgreSQL · MongoDB</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="architecture-connector">↓</div>
+
+            <div class="architecture-layer infrastructure-layer">
+                <div class="architecture-icon">☁</div>
+                <div>
+                    <strong>Infrastructure</strong>
+                    <p>Docker · Kubernetes · Microsoft Azure</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- INNOVACIÓN -->
+    <div class="panel info-panel">
+
+        <div class="panel-header">
+            <div>
+                <h3>6. ¿Qué hace innovadora a la plataforma?</h3>
+                <p>De un dashboard tradicional a una inteligencia financiera colaborativa</p>
+            </div>
+            <span class="tag">AI INNOVATION</span>
+        </div>
+
+        <div class="innovation-banner">
+            <div class="innovation-icon">✧</div>
+            <div>
+                <h4>Autonomous AI Financial Intelligence Platform</h4>
+                <p>
+                    Los agentes no solamente presentan indicadores:
+                    investigan, colaboran, analizan información y generan
+                    explicaciones para apoyar las decisiones financieras.
+                </p>
+            </div>
+        </div>
+
+        <h4 class="scenario-title">Caso práctico: evaluación de una solicitud de crédito</h4>
+
+        <div class="workflow">
+
+            <div class="workflow-step">
+                <div class="workflow-number">01</div>
+                <div>
+                    <h4>Solicitud del cliente</h4>
+                    <p>El sistema recibe ingresos, historial crediticio y obligaciones financieras.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="workflow-number">02</div>
+                <div>
+                    <h4>Credit Risk Agent</h4>
+                    <p>XGBoost calcula la probabilidad de incumplimiento (PD).</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="workflow-number">03</div>
+                <div>
+                    <h4>Explainability Agent</h4>
+                    <p>SHAP identifica los factores que más influyen en el resultado.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="workflow-number">04</div>
+                <div>
+                    <h4>Compliance Agent</h4>
+                    <p>Verifica que la evaluación respete las políticas y requisitos normativos.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step">
+                <div class="workflow-number">05</div>
+                <div>
+                    <h4>Supervisor Agent</h4>
+                    <p>Consolida los resultados y prepara una recomendación explicable para el analista.</p>
+                </div>
+            </div>
+
+            <div class="workflow-step final-step">
+                <div class="workflow-number">06</div>
+                <div>
+                    <h4>Decisión humana</h4>
+                    <p>El analista evalúa la recomendación y aprueba, rechaza o solicita información adicional.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="human-decision-note">
+            <span>✓</span>
+            La decisión final permanece bajo supervisión humana.
+        </div>
+
+    </div>
+
+    <!-- REFERENCIA -->
+    <div class="info-reference">
+        <div>
+            <strong>FinAgent 360</strong>
+            <p>Autonomous AI Financial Intelligence Platform</p>
+        </div>
+
+        <a href="https://llf.vc/solutions/ai-underwriting"
+           target="_blank"
+           rel="noopener noreferrer">
+            Referencia: AI Underwriting Engine ↗
+        </a>
+    </div>
+
+</section>
+
+        <footer class="dashboard-footer">
+
+            <span>FinAgent 360 · Autonomous AI Financial Intelligence Platform</span>
+
+     
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- CHART.JS -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<style>
+
+.finagent {
+
+    --background: #f4f6fb;
+    --sidebar: #101b31;
+    --primary: #2563eb;
+    --text: #17243b;
+    --muted: #8793a8;
+
+    display: flex;
+    min-height: 100vh;
+    margin: -20px;
+    background: var(--background);
+    color: var(--text);
+    font-family: Inter, Arial, sans-serif;
+
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+
+    width: 245px;
+    min-width: 245px;
+    background: var(--sidebar);
+    color: white;
+    padding: 25px 16px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.brand {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 8px 35px;
+
+}
+
+.brand-icon {
+
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    font-weight: bold;
+
+}
+
+.brand h2 {
+
+    margin: 0;
+    font-size: 17px;
+
+}
+
+.brand small {
+
+    color: #94a3b8;
+    font-size: 10px;
+
+}
+
+.menu-label {
+
+    color: #71819b;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    padding: 10px 12px;
+
+}
+
+.second-label {
+
+    margin-top: 30px;
+
+}
+
+.menu-item {
+
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 13px;
+    color: #aebbd0;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 5px;
+
+}
+
+.menu-item span {
+
+    font-size: 18px;
+
+}
+
+.menu-item:hover,
+.menu-item.active {
+
+    background: #243b60;
+    color: white;
+
+}
+
+.menu-item.active {
+
+    border-left: 3px solid #3b82f6;
+
+}
+
+.sidebar-bottom {
+
+    margin-top: auto;
+    background: #1a2a44;
+    padding: 15px;
+    border-radius: 9px;
+    font-size: 12px;
+
+}
+
+.sidebar-bottom small {
+
+    display: block;
+    color: #94a3b8;
+    margin-top: 7px;
+
+}
+
+.online-dot {
+
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    margin-right: 6px;
+
+}
+
+
+/* MAIN */
+
+.main-content {
+
+    flex: 1;
+    min-width: 0;
+    padding: 0 30px 25px;
+
+}
+
+.topbar {
+
+    height: 65px;
+    border-bottom: 1px solid #e4e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.breadcrumb {
+
+    font-size: 10px;
+    color: #8995a8;
+    letter-spacing: 1px;
+
+}
+
+.top-actions {
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+}
+
+.demo-badge,
+.tag {
+
+    background: #e9f0ff;
+    color: #2563eb;
+    font-size: 10px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+
+}
+
+.notification {
+
+    font-size: 20px;
+
+}
+
+.avatar {
+
+    background: #dbeafe;
+    color: #2563eb;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+    font-weight: bold;
+
+}
+
+
+/* HEADING */
+
+.page-heading {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 25px;
+
+}
+
+.page-heading h1 {
+
+    font-size: 26px;
+    margin: 0;
+    font-weight: 750;
+
+}
+
+.page-heading p {
+
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 0;
+
+}
+
+.date-label {
+
+    font-size: 12px;
+    font-weight: bold;
+    color: #64748b;
+
+}
+
+
+/* KPI */
+
+.kpi-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 22px;
+
+}
+
+.kpi-card,
+.panel {
+
+    background: white;
+    border: 1px solid #e8ebf2;
+    border-radius: 12px;
+
+}
+
+.kpi-card {
+
+    padding: 20px;
+
+}
+
+.kpi-top {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #64748b;
+
+}
+
+.kpi-icon {
+
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+
+}
+
+.blue { background: #e8f0ff; color: #2563eb; }
+.orange { background: #fff2df; color: #e58b20; }
+.green { background: #e3f8ee; color: #16a36a; }
+.purple { background: #f1eaff; color: #8855d8; }
+
+.kpi-card h2 {
+
+    font-size: 27px;
+    margin: 18px 0 13px;
+    letter-spacing: -1px;
+
+}
+
+.kpi-footer {
+
+    display: flex;
+    gap: 7px;
+    font-size: 10px;
+    color: #94a3b8;
+    flex-wrap: wrap;
+
+}
+
+.positive { color: #16a36a; font-weight: bold; }
+.negative { color: #e58b20; font-weight: bold; }
+
+
+/* CHARTS */
+
+.charts-grid {
+
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 18px;
+    margin-bottom: 22px;
+
+}
+
+.panel {
+
+    padding: 20px;
+    margin-bottom: 20px;
+
+}
+
+.panel-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 22px;
+
+}
+
+.panel-header h3 {
+
+    margin: 0;
+    font-size: 15px;
+
+}
+
+.panel-header p {
+
+    font-size: 11px;
+    color: #94a3b8;
+    margin: 7px 0 0;
+
+}
+
+.risk-chart-container {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+    min-height: 200px;
+
+}
+
+.doughnut-container {
+
+    position: relative;
+    width: 190px;
+    height: 190px;
+
+}
+
+.chart-center {
+
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+
+}
+
+.chart-center strong {
+
+    font-size: 25px;
+
+}
+
+.chart-center small {
+
+    color: #94a3b8;
+    font-size: 11px;
+
+}
+
+.chart-legend {
+
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    flex: 1;
+
+}
+
+.chart-legend div {
+
+    display: grid;
+    grid-template-columns: 10px 1fr auto;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #64748b;
+
+}
+
+.chart-legend strong {
+
+    color: #17243b;
+
+}
+
+.legend-color {
+
+    width: 9px;
+    height: 9px;
+    border-radius: 3px;
+
+}
+
+.low { background: #2563eb; }
+.medium { background: #f59e0b; }
+.high { background: #ef4444; }
+
+.line-chart-container {
+
+    height: 210px;
+
+}
+
+
+/* AGENTS */
+
+.active-agents {
+
+    background: #e8f8ef;
+    color: #15965e;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+
+}
+
+.agents-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+
+}
+
+.agent-card {
+
+    border: 1px solid #e8ebf2;
+    padding: 16px;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+.agent-icon {
+
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+
+}
+
+.agent-status {
+
+    position: absolute;
+    right: 12px;
+    top: 20px;
+    color: #16a36a;
+    font-size: 10px;
+
+}
+
+.agent-status span {
+
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #16a36a;
+    border-radius: 50%;
+    margin-right: 4px;
+
+}
+
+.agent-card h4 {
+
+    font-size: 13px;
+    margin: 17px 0 9px;
+
+}
+
+.agent-card p {
+
+    color: #8995a8;
+    font-size: 11px;
+    line-height: 1.7;
+    min-height: 58px;
+
+}
+
+.agent-footer {
+
+    border-top: 1px solid #edf0f5;
+    padding-top: 12px;
+    display: flex;
+    justify-content: space-between;
+    color: #94a3b8;
+    font-size: 10px;
+
+}
+
+
+/* ALERTS */
+
+.alert-count {
+
+    background: #fff1e9;
+    color: #e47735;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+
+}
+
+.alert-item {
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 15px 0;
+    border-top: 1px solid #edf0f5;
+
+}
+
+.alert-icon {
+
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+
+}
+
+.danger {
+
+    background: #feecec;
+    color: #e34848;
+
+}
+
+.warning {
+
+    background: #fff3df;
+    color: #df962b;
+
+}
+
+.alert-description {
+
+    flex: 1;
+
+}
+
+.alert-description h4 {
+
+    font-size: 12px;
+    margin: 0 0 5px;
+
+}
+
+.alert-description p {
+
+    font-size: 10px;
+    color: #94a3b8;
+    margin: 0;
+
+}
+
+.alert-priority {
+
+    font-size: 10px;
+    font-weight: bold;
+
+}
+
+.alert-priority.high { color: #e34848; }
+.alert-priority.medium { color: #d99526; }
+
+.review-btn {
+
+    border: 1px solid #dce4f0;
+    background: white;
+    border-radius: 6px;
+    padding: 8px 13px;
+    color: #475569;
+    cursor: pointer;
+    font-size: 10px;
+
+}
+
+.review-btn:hover {
+
+    background: #eff6ff;
+    color: #2563eb;
+
+}
+
+
+/* FOOTER */
+
+.dashboard-footer {
+
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #94a3b8;
+    padding: 10px 0;
+
+
+}
+
+
+
+/* =====================================
+   INFO SECTION
+===================================== */
+
+.info-section {
+    margin-top: 35px;
+}
+
+.info-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 22px;
+    gap: 15px;
+}
+
+.info-heading h2 {
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.info-heading p {
+    color: #8793a8;
+    font-size: 12px;
+    margin: 0;
+}
+
+.info-label {
+    color: #2563eb;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.info-version {
+    background: #e9f0ff;
+    color: #2563eb;
+    border-radius: 5px;
+    padding: 8px 11px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.info-panel {
+    margin-bottom: 22px;
+}
+
+.info-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    font-size: 12px;
+}
+
+.info-table th {
+    background: #f7f9fc;
+    color: #64748b;
+    text-align: left;
+    padding: 14px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.info-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #edf0f5;
+    color: #64748b;
+}
+
+.info-table td strong {
+    color: #17243b;
+}
+
+.tech-tag {
+    display: inline-block;
+    background: #eef4ff;
+    color: #2563eb;
+    padding: 5px 7px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* ARCHITECTURE */
+
+.architecture-flow {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.architecture-layer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px;
+    border: 1px solid #e6ebf3;
+    background: #fbfcff;
+    border-radius: 10px;
+}
+
+.architecture-layer strong {
+    display: block;
+    color: #17243b;
+    font-size: 13px;
+}
+
+.architecture-layer p {
+    margin: 6px 0 0;
+    color: #8793a8;
+    font-size: 11px;
+}
+
+.architecture-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    display: grid;
+    place-items: center;
+    background: #e8f0ff;
+    color: #2563eb;
+    border-radius: 9px;
+    font-size: 20px;
+}
+
+.gateway-layer .architecture-icon {
+    background: #e3f8ee;
+    color: #16a36a;
+}
+
+.orchestration-layer .architecture-icon {
+    background: #f1eaff;
+    color: #8855d8;
+}
+
+.infrastructure-layer .architecture-icon {
+    background: #e0f2fe;
+    color: #0284c7;
+}
+
+.architecture-connector {
+    text-align: center;
+    color: #2563eb;
+    font-size: 22px;
+    padding: 5px;
+}
+
+.architecture-agents {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 13px;
+}
+
+.architecture-agents span {
+    background: #f1eaff;
+    color: #8855d8;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.architecture-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+/* INNOVATION */
+
+.innovation-banner {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+    background: #f1f6ff;
+    border: 1px solid #dce8ff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.innovation-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    display: grid;
+    place-items: center;
+    background: #2563eb;
+    color: white;
+    border-radius: 12px;
+    font-size: 23px;
+}
+
+.innovation-banner h4 {
+    margin: 0 0 7px;
+    color: #17243b;
+    font-size: 14px;
+}
+
+.innovation-banner p {
+    margin: 0;
+    color: #64748b;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.scenario-title {
+    margin: 28px 0 18px;
+    font-size: 14px;
+    color: #17243b;
+}
+
+.workflow {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+}
+
+.workflow-step {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    padding: 16px;
+    border: 1px solid #e8ebf2;
+    border-radius: 9px;
+    background: #fff;
+}
+
+.workflow-number {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: #e8f0ff;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.workflow-step h4 {
+    font-size: 12px;
+    margin: 2px 0 7px;
+    color: #17243b;
+}
+
+.workflow-step p {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #8793a8;
+    margin: 0;
+}
+
+.final-step .workflow-number {
+    background: #e3f8ee;
+    color: #16a36a;
+}
+
+.human-decision-note {
+    margin-top: 18px;
+    padding: 13px;
+    background: #eaf8f0;
+    color: #168653;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.human-decision-note span {
+    margin-right: 7px;
+}
+
+.info-reference {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 5px;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.info-reference strong {
+    color: #17243b;
+}
+
+.info-reference p {
+    margin: 5px 0 0;
+}
+
+.info-reference a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.info-reference a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+    .kpi-grid,
+    .agents-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .charts-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+@media(max-width:750px){
+
+    .sidebar {
+
+        display: none;
+
+    }
+
+    .main-content {
+
+        padding: 0 15px;
+
+    }
+
+    .finagent {
+
+        margin: -10px;
+
+    }
+
+    .kpi-grid,
+    .agents-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .page-heading {
+
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+    .risk-chart-container {
+
+        flex-direction: column;
+
+    }
+
+    .alert-item {
+
+        flex-wrap: wrap;
+
+    }
+
+    .dashboard-footer {
+
+        flex-direction: column;
+        gap: 8px;
+
+    }
+
+    .info-heading,
+    .info-reference {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .architecture-grid,
+    .workflow {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+
+<script>
+
+// =====================================
+// RISK DISTRIBUTION
+// =====================================
+
+new Chart(
+    document.getElementById('riskChart'),
+    {
+        type: 'doughnut',
+
+        data: {
+            labels: [
+                'Bajo riesgo',
+                'Riesgo medio',
+                'Alto riesgo'
+            ],
+
+            datasets: [{
+                data: [55, 36.6, 8.4],
+
+                backgroundColor: [
+                    '#2563eb',
+                    '#f59e0b',
+                    '#ef4444'
+                ],
+
+                borderWidth: 0,
+                hoverOffset: 7
+            }]
+        },
+
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+
+            cutout: '76%',
+
+            plugins: {
+                legend: {
+                    display: false
+                }
+            }
+        }
+    }
+);
+
+
+// =====================================
+// RISK EVOLUTION
+// =====================================
+
+new Chart(
+    document.getElementById('evolutionChart'),
+    {
+        type: 'line',
+
+        data: {
+            labels: [
+                'Jul',
+                'Ago',
+                'Sep',
+                'Oct',
+                'Nov',
+                'Dic'
+            ],
+
+            datasets: [{
+
+                label: 'Índice de riesgo',
+
+                data: [
+                    6,
+                    6.4,
+                    7.1,
+                    7.8,
+                    7.5,
+                    8.4
+                ],
+
+                borderColor: '#2563eb',
+
+                backgroundColor: 'rgba(37,99,235,0.10)',
+
+                fill: true,
+
+                tension: 0.4,
+
+                borderWidth: 3,
+
+                pointRadius: 4,
+
+                pointBackgroundColor: '#2563eb'
+
+            }]
+        },
+
+        options: {
+
+            responsive: true,
+            maintainAspectRatio: false,
+
+            plugins: {
+                legend: {
+                    display: false
+                }
+            },
+
+            scales: {
+
+                y: {
+                    min: 5,
+                    max: 10,
+
+                    ticks: {
+                        callback: function(value) {
+                            return value + '%';
+                        },
+
+                        font: {
+                            size: 10
+                        }
+                    },
+
+                    grid: {
+                        color: '#edf0f5'
+                    }
+                },
+
+                x: {
+                    grid: {
+                        display: false
+                    },
+
+                    ticks: {
+                        font: {
+                            size: 10
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+);
+
+</script>
+
+{% endblock %}

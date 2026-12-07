@@ -55,7 +55,10 @@ def ver(request):
     return render(
         request,
         'asistencia/ver.html'
-    )    
+    )
+    
+def credit(request):
+    return render(request, 'credit/credit.html')
 
 class PersonaListView(ListAPIView):
     queryset = Persona.objects.all()

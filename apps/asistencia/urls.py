@@ -18,5 +18,7 @@ urlpatterns = [
         views.ver,
         name='ver'
     ),
+    
+    path('credit/', views.credit, name='credit'),
 
 ]
